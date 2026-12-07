@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五子棋 隐私政策</title>
+<meta name="description" content="《五子棋》隐私政策：完全离线的单机五子棋游戏，不收集、不上传任何个人信息。">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #f3f6f1;
+    color: #1e2a22;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+  }
+  .hero {
+    background: radial-gradient(900px 500px at 80% 0%, rgba(122, 211, 164, 0.18), transparent 60%),
+      linear-gradient(135deg, #1f5c40 0%, #123726 58%, #0b2418 100%);
+    color: #f8f4e8;
+    padding: 54px 22px 76px;
+  }
+  .hero-inner { max-width: 820px; margin: 0 auto; }
+  .game-name {
+    display: inline-block;
+    padding: 5px 12px;
+    border: 1px solid rgba(248, 244, 232, 0.28);
+    border-radius: 999px;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    color: #cdebd9;
+  }
+  h1 {
+    margin: 16px 0 6px;
+    font-size: 38px;
+    line-height: 1.25;
+    letter-spacing: 0.04em;
+    font-weight: 800;
+  }
+  .sub { margin: 0; font-size: 14px; color: rgba(248, 244, 232, 0.72); }
+  .meta {
+    margin-top: 22px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 26px;
+    font-size: 13px;
+    color: rgba(248, 244, 232, 0.82);
+  }
+  .meta b { color: #fff; font-weight: 600; }
+  main {
+    max-width: 820px;
+    margin: -44px auto 0;
+    padding: 0 18px 40px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #e2e9df;
+    border-radius: 18px;
+    box-shadow: 0 22px 55px rgba(24, 54, 38, 0.10);
+    padding: 34px 34px 30px;
+  }
+  .identity {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin-bottom: 26px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: #f1f7f2;
+    border: 1px solid #dceadf;
+    font-size: 14px;
+    color: #33513f;
+  }
+  .identity strong { font-weight: 700; color: #173d2a; }
+  h2 {
+    margin: 32px 0 10px;
+    padding-left: 12px;
+    border-left: 4px solid #2f7a55;
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 700;
+    color: #173d2a;
+  }
+  h2:first-of-type { margin-top: 8px; }
+  p { margin: 9px 0; }
+  ul { margin: 8px 0 12px; padding-left: 22px; }
+  li { margin: 5px 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 18px;
+    font-size: 14px;
+  }
+  th, td {
+    border: 1px solid #dfe8e1;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: #f3f8f4; color: #1d442f; font-weight: 700; }
+  .fill {
+    background: #fff2c9;
+    border-bottom: 1px dashed #b88719;
+    padding: 0 3px;
+    font-weight: 600;
+    color: #6b4a00;
+  }
+  .note {
+    margin: 16px 0;
+    padding: 13px 15px;
+    border-radius: 10px;
+    background: #f7f9f6;
+    border: 1px solid #e4ebe2;
+    font-size: 14px;
+    color: #405148;
+  }
+  .contact {
+    margin-top: 30px;
+    padding: 18px 20px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #f3f8f4, #eef5ef);
+    border: 1px solid #dceadf;
+  }
+  .contact p { margin: 4px 0; }
+  footer {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 0 22px 34px;
+    text-align: center;
+    font-size: 12px;
+    color: #7c8b80;
+  }
+  code {
+    background: #eef3ee;
+    border-radius: 5px;
+    padding: 1px 5px;
+    font-size: 13px;
+  }
+  @media (max-width: 620px) {
+    .hero { padding: 38px 18px 64px; }
+    h1 { font-size: 30px; }
+    main { margin-top: -40px; padding: 0 12px 28px; }
+    .card { padding: 24px 18px; border-radius: 14px; }
+    h2 { font-size: 18px; }
+    table { font-size: 13px; }
+    th, td { padding: 8px; }
+  }
+
+  h3 { margin: 22px 0 8px; font-size: 16px; color: #1d442f; font-weight: 700; }
+  .toc { margin: 18px 0 8px; padding: 16px 18px; border-radius: 12px; background: #f5f9f5; border: 1px solid #e0ebe1; }
+  .toc p { margin: 0 0 8px; font-weight: 700; color: #173d2a; }
+  .toc ol { margin: 0; padding-left: 22px; }
+  .toc li { margin: 4px 0; }
+  .notice { margin: 0 0 24px; padding: 16px 18px; border-radius: 12px; background: #f6faf6; border: 1px solid #dfeae1; }
+  .notice p { margin: 6px 0; }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="game-name">游戏名称：五子棋</div>
+      <h1>《五子棋》隐私政策</h1>
+      <p class="sub">完全离线的单机五子棋游戏</p>
+      <div class="meta">
+        <span>游戏名称：<b>五子棋</b></span>
+        <span>开发者：<b>脑洞大开工作室</b></span>
+        <span>生效日期：<b>2026 年 12 月 7 日</b></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="card">
+      <div class="identity">
+        <span>开发者（运营主体）：<strong>脑洞大开工作室</strong></span>
+        <span>联系邮箱：<strong>2695489898@qq.com</strong></span>
+      </div>
+
+      <div class="notice">
+        <p><strong>温馨提示</strong></p>
+        <p>欢迎使用《五子棋》。本游戏是一款完全离线的单机五子棋游戏，不收集、不上传任何个人信息，无账号、无广告、无内购、无第三方数据 SDK。</p>
+        <p>请您在使用前仔细阅读并理解本隐私政策。如您同意本政策，即可开始使用本游戏。</p>
+      </div>
+
+      <p>脑洞大开工作室（以下简称“我们”）系移动应用程序“五子棋”（以下简称“本游戏”）的运营者。我们非常重视保护用户的个人信息和隐私。本政策说明我们如何处理（以及不处理）您的个人信息，以及您所享有的相关权利。</p>
+      <p>本政策仅适用于我们通过本游戏向您提供服务所收集的信息，不适用于第三方通过本游戏向您提供服务所收集的信息。</p>
+
+      <div class="toc">
+        <p>本隐私政策将帮助您了解以下内容：</p>
+        <ol>
+          <li>我们如何收集和使用您的个人信息</li>
+          <li>我们如何保存您的个人信息</li>
+          <li>我们如何使用 Cookies 和同类技术</li>
+          <li>我们如何共享、转让、公开披露您的个人信息</li>
+          <li>第三方产品或服务如何获得您的个人信息</li>
+          <li>我们如何保护您的个人信息</li>
+          <li>您如何管理您的个人信息</li>
+          <li>我们如何处理未成年人的个人信息</li>
+          <li>本隐私政策如何更新</li>
+          <li>如何联系我们</li>
+        </ol>
+      </div>
+
+      <h2>一、我们如何收集和使用您的个人信息</h2>
+      <h3>（一）我们如何收集您的个人信息</h3>
+      <p>本游戏不收集任何个人信息。具体而言：</p>
+      <ul>
+        <li>无需注册、无需登录，不要求填写姓名、手机号、邮箱或任何账号信息。</li>
+        <li>不进行实名认证，不收集身份证件类型、证件号码等信息。</li>
+        <li>不收集设备标识符、IP 地址、位置、通讯录、照片、剪贴板、应用列表等个人信息。</li>
+        <li>不包含账号系统、支付、广告、统计或第三方数据 SDK。</li>
+        <li>不发起外部网络请求，不会上传、共享、转让或公开披露任何数据。</li>
+      </ul>
+
+      <p>个人信息收集清单：</p>
+      <table>
+        <thead>
+          <tr><th>信息类型</th><th>是否收集</th><th>用途</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>姓名、手机号、邮箱</td><td>否</td><td>—</td></tr>
+          <tr><td>身份证件类型、证件号码</td><td>否</td><td>—</td></tr>
+          <tr><td>设备标识符、IP 地址、位置</td><td>否</td><td>—</td></tr>
+          <tr><td>通讯录、照片、剪贴板、应用列表</td><td>否</td><td>—</td></tr>
+          <tr><td>对局进度、音效/震动设置</td><td>仅保存在设备本地</td><td>恢复对局与偏好</td></tr>
+        </tbody>
+      </table>
+
+      <h3>（二）设备权限调用情况</h3>
+      <p>本游戏不申请相机、麦克风、位置、通讯录、照片/存储、日历、电话等敏感权限。仅在 Android 安装包中声明以下系统权限：</p>
+      <table>
+        <thead>
+          <tr><th>系统</th><th>权限</th><th>调用目的</th><th>是否询问</th><th>可否关闭</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Android</td>
+            <td><code>INTERNET</code></td>
+            <td>Capacitor WebView 加载应用内置的本地页面；不发起外部网络请求，不上传数据</td>
+            <td>安装时由系统声明，无运行时弹窗</td>
+            <td>不可单独关闭</td>
+          </tr>
+          <tr>
+            <td>Android</td>
+            <td><code>VIBRATE</code></td>
+            <td>可选的落子震动反馈</td>
+            <td>安装时由系统声明，无运行时弹窗</td>
+            <td>可在游戏内关闭震动</td>
+          </tr>
+          <tr>
+            <td>HarmonyOS NEXT</td>
+            <td>无</td>
+            <td>全部资源随安装包内置</td>
+            <td>—</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>iOS</td>
+            <td>无</td>
+            <td>—</td>
+            <td>—</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note">如果系统或应用商店显示 Capacitor 等运行框架的内部权限，这些权限仅用于运行应用本身，不用于收集个人信息。</p>
+
+      <h3>（三）我们如何使用您的个人信息</h3>
+      <p>本游戏不收集个人信息，因此不会将个人信息用于任何目的。对局进度、音效/震动开关、难度与执子偏好仅在设备本地用于恢复对局和保持您的设置。</p>
+
+      <h3>（四）其他规则</h3>
+      <p>由于本游戏不收集个人信息，法律法规允许的无需征得授权同意的例外情形在本游戏中不适用。如未来功能变化涉及个人信息处理，我们将依法另行告知并取得必要的授权同意。</p>
+
+      <h2>二、我们如何保存您的个人信息</h2>
+      <p>本游戏不设服务器，不上传、不存储任何个人信息。对局进度和设置仅保存在您的设备本地：Android / iOS 使用 WebView 本地存储（localStorage），HarmonyOS 使用系统 Preferences。</p>
+      <p><strong>保存期限：</strong>本地数据保存至您卸载本游戏或在系统设置中清除应用数据为止。本游戏没有服务器副本，不存在云端存储期限。</p>
+      <p><strong>保存地点：</strong>仅保存在您的设备本地，不涉及中国境内外的服务器存储或个人信息跨境传输。</p>
+      <p>卸载本游戏或在系统设置中清除应用数据后，本地数据会被删除，我们无法恢复，也无法访问。</p>
+
+      <h2>三、我们如何使用 Cookies 和同类技术</h2>
+      <p>本游戏不使用 Cookies、Flash Cookies、像素标签、广告标识符或其他追踪技术，也不接入第三方广告或统计服务。</p>
+      <p>本游戏使用 WebView localStorage（Android / iOS）或系统 Preferences（HarmonyOS）仅用于保存对局进度、音效/震动开关、难度与执子偏好。这些本地存储不用于追踪、用户画像或广告，也不会被上传。您可以通过卸载本游戏或在系统设置中清除应用数据来删除。</p>
+
+      <h2>四、我们如何共享、转让、公开披露您的个人信息</h2>
+      <h3>（一）共享</h3>
+      <p>本游戏不收集个人信息，因此不会与任何公司、组织或个人共享您的个人信息，也不会与关联公司或业务合作伙伴共享。</p>
+      <h3>（二）转让</h3>
+      <p>本游戏不会将您的个人信息转让给任何公司、组织或个人。</p>
+      <h3>（三）公开披露</h3>
+      <p>本游戏不会公开披露您的个人信息。</p>
+      <h3>（四）例外情况</h3>
+      <p>如法律法规、司法机关或行政机关依法提出要求，我们将在法律允许的范围内配合。由于本游戏不收集个人信息，实际不会发生此类提供。</p>
+
+      <h2>五、第三方产品或服务如何获得您的个人信息</h2>
+      <p>本游戏未接入任何第三方 SDK、账号登录、支付、广告、统计、推送、社交分享或其他第三方服务，因此不存在第三方通过本游戏获得您个人信息的情形。</p>
+      <p>第三方 SDK 清单：无。</p>
+
+      <h2>六、我们如何保护您的个人信息</h2>
+      <p>本游戏不设服务器、不上传数据，个人信息不会离开您的设备。我们无法访问您设备上的对局进度和设置，也不会将其用于其他用途。</p>
+      <p>本地数据由操作系统沙箱保护。建议您为设备设置锁屏密码，以保护设备上的本地数据。由于我们不收集、不传输个人信息，不存在因服务器泄露导致个人信息安全事件的情形。</p>
+      <p>如未来功能变化涉及个人信息处理，我们将依法采取符合业界标准的安全防护措施，并在发生安全事件时按规定告知您。</p>
+
+      <h2>七、您如何管理您的个人信息</h2>
+      <p>本游戏无账号系统，不收集个人信息，因此不存在通过账号访问、更正、删除个人信息或注销账号的操作。</p>
+      <ul>
+        <li><strong>删除本地数据：</strong>卸载本游戏，或在系统设置中清除应用数据。</li>
+        <li><strong>撤回授权：</strong>本游戏仅使用可选的震动反馈，可在游戏内关闭震动，或在系统设置中关闭应用权限。</li>
+        <li><strong>响应请求：</strong>如您对本政策或个人信息处理有疑问，可通过下方邮箱联系我们；我们将在 15 个工作日内回复。</li>
+      </ul>
+      <p>如您对我们的回复不满意，可向有关监管部门投诉或举报。由于本游戏不收集个人信息，通常不涉及个人信息权利请求。</p>
+
+      <h2>八、我们如何处理未成年人的个人信息</h2>
+      <p>本游戏不收集任何个人信息，也不要求实名认证或填写年龄，儿童可以在监护人指导下使用。</p>
+      <p>如监护人认为我们在不知情的情况下收集了未成年人的个人信息（实际不会发生），可通过下方邮箱联系我们，我们会尽快核实并删除。</p>
+
+      <h2>九、本隐私政策如何更新</h2>
+      <p>我们可能适时更新本政策。更新后的政策将在本页面发布，并标明更新日期；如变更会实质性影响您的权利，我们会以显著方式提示。</p>
+      <p>如您不同意更新后的政策，请停止使用本游戏并卸载；继续使用视为接受更新后的政策。</p>
+
+      <h2>十、如何联系我们</h2>
+      <div class="contact">
+        <p>开发者（运营主体）：脑洞大开工作室</p>
+        <p>联系邮箱：2695489898@qq.com</p>
+        <p>我们将在收到您的问题后 15 个工作日内回复。</p>
+      </div>
+      <p class="note">本政策更新日期与生效日期均为 2026 年 12 月 7 日，适用于《五子棋》。如本政策与法律法规相冲突，以法律法规为准。</p>
+    </article>
+  </main>
+
+  <footer>
+    本页面为《五子棋》的隐私政策，最后更新于 2026 年 12 月 7 日。
+  </footer>
+</body>
+</html>
